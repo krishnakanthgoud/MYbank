@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBank App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🏦 MyBank Application</h1>
+
+        <!-- Create Account -->
+        <div class="card">
+            <h2>Create Account</h2>
+
+            <input type="text" id="name" placeholder="Enter Name">
+            <input type="number" id="initialBalance" placeholder="Initial Balance">
+
+            <button onclick="createAccount()">Create Account</button>
+
+            <p id="createResult"></p>
+        </div>
+
+        <!-- Check Balance -->
+        <div class="card">
+            <h2>Check Balance</h2>
+
+            <input type="number" id="balanceId" placeholder="Account ID">
+
+            <button onclick="checkBalance()">Check Balance</button>
+
+            <p id="balanceResult"></p>
+        </div>
+
+        <!-- Deposit -->
+        <div class="card">
+            <h2>Deposit</h2>
+
+            <input type="number" id="depositId" placeholder="Account ID">
+            <input type="number" id="depositAmount" placeholder="Amount">
+
+            <button onclick="depositMoney()">Deposit</button>
+
+            <p id="depositResult"></p>
+        </div>
+
+        <!-- Withdraw -->
+        <div class="card">
+            <h2>Withdraw</h2>
+
+            <input type="number" id="withdrawId" placeholder="Account ID">
+            <input type="number" id="withdrawAmount" placeholder="Amount">
+
+            <button onclick="withdrawMoney()">Withdraw</button>
+
+            <p id="withdrawResult"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
